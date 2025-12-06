@@ -14,8 +14,8 @@ short_description: Visualize Binary Search
     Binary Search
 
 ##  Demo video/gif/screenshot of test
-    <img src="test_output_1.png" alt="test output 1" width="400">
-    <img src="test_output_2.png" alt="test output 1" width="400">
+<img src="test_output_1.png" alt="test output 1" width="400">
+<img src="test_output_2.png" alt="test output 1" width="400">
 
 ## Problem Breakdown & Computational Thinking
     Decomposition:
